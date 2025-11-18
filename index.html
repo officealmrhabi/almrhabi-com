@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب المرهبي للسفريات والسياحه</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* الأساسيات */
+        :root {
+            --primary: #1a5276;
+            --secondary: #d4ac0d;
+            --light: #f8f9fa;
+            --dark: #1e2a3a;
+            --accent: #2980b9;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 95%;
+            margin: 0 auto;
+            padding: 0 10px;
+        }
+        
+        /* الشريط العلوي */
+        .top-bar {
+            background-color: var(--primary);
+            color: white;
+            padding: 10px 0;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            text-align: center;
+        }
+        
+        .contact-info i {
+            margin-left: 5px;
+            color: var(--secondary);
+        }
+        
+        .social-icons {
+            text-align: center;
+            margin-top: 10px;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin: 0 8px;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary);
+        }
+        
+        /* رأس الصفحة */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            justify-content: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            overflow: hidden;
+            border: 2px solid var(--primary);
+        }
+        
+        .logo-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+        
+        .logo-text span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--dark);
+            margin-top: 5px;
+        }
+        
+        nav {
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            margin: 5px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+            display: block;
+        }
+        
+        nav ul li a:hover, nav ul li a.active {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        /* قسم الهيرو */
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(26, 82, 118, 0.9)), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1rem;
+            margin: 0 auto 30px;
+            max-width: 100%;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--dark);
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background-color: #f1c40f;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* قسم الخدمات */
+        .services {
+            padding: 60px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-title h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .services-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .service-card {
+            background-color: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon {
+            background-color: var(--primary);
+            color: white;
+            font-size: 2rem;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .service-content {
+            padding: 20px;
+        }
+        
+        .service-content h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .service-content p {
+            font-size: 0.9rem;
+        }
+        
+        /* قسم عن المكتب */
+        .about {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+        
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* قسم التواصل الاجتماعي */
+        .social-section {
+            padding: 40px 0;
+            background-color: var(--light);
+            text-align: center;
+        }
+        
+        .social-section h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            text-decoration: none;
+            color: var(--dark);
+            transition: transform 0.3s;
+        }
+        
+        .social-link:hover {
+            transform: translateY(-5px);
+        }
+        
+        .social-link i {
+            margin-left: 8px;
+            font-size: 1.2rem;
+        }
+        
+        .social-link.facebook {
+            color: #3b5998;
+        }
+        
+        .social-link.twitter {
+            color: #1da1f2;
+        }
+        
+        .social-link.instagram {
+            color: #e4405f;
+        }
+        
+        .social-link.whatsapp {
+            color: #25d366;
+        }
+        
+        /* قسم شركاؤنا */
+        .partners {
+            padding: 60px 0;
+            background-color: white;
+        }
+        
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .partner-logo {
+            background-color: var(--light);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .partner-logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .partner-logo div {
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 0.9rem;
+        }
+        
+        /* قسم شركات الطيران */
+        .airlines {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .airlines-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        
+        .airline-logo {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .airline-logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .airline-logo div {
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 0.9rem;
+        }
+        
+        /* قسم التواصل */
+        .contact {
+            padding: 60px 0;
+            background: linear-gradient(rgba(26, 82, 118, 0.9), rgba(26, 82, 118, 0.9)), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+        
+        .contact-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+        }
+        
+        .contact-details {
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .contact-item i {
+            font-size: 1.1rem;
+            margin-left: 10px;
+            margin-top: 5px;
+            color: var(--secondary);
+        }
+        
+        .contact-item div h4 {
+            margin-bottom: 5px;
+        }
+        
+        .contact-form {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .contact-form h3 {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .contact-form .btn {
+            width: 100%;
+            text-align: center;
+        }
+        
+        /* الخريطة */
+        .map {
+            height: 300px;
+            margin-top: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* التذييل */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 8px;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .footer-column p {
+            font-size: 0.9rem;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+        
+        /* تحسينات للشاشات الصغيرة جداً */
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.7rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.6rem;
+            }
+            
+            .partners-grid, .airlines-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.1rem;
+            }
+            
+            .logo-text span {
+                font-size: 0.7rem;
+            }
+        }
+        
+        /* إخفاء أي عناصر قد تسبب التمرير الأفقي */
+        body, .container, header, section, footer {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- الشريط العلوي -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <div><i class="fas fa-phone"></i> 777471500 | 737577774 | 73590666 | 711771603</div>
+                <div><i class="fas fa-envelope"></i> office.almrhabi@gmail.com</div>
+            </div>
+            <div class="social-icons">
+    <a href="https://www.facebook.com/share/1CcYpMse2c/" target="_blank" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://tiktok.com/@office.almrhabi" target="_blank" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+    <a href="https://instagram.com/office.almrhabi" target="_blank" title="انستغرام"><i class="fab fa-instagram"></i></a>
+    <a href="https://wa.me/967777471500" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+    <!-- رأس الصفحة -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-img">
+                        <!-- شعار المكتب -->
+                        <img src="https://i.ibb.co/G4JwcRhp/Picsart-25-11-18-08-26-24-575.png" alt="شعار مكتب المرهبي">
+                    </div>
+                    <div class="logo-text">
+                        <h1>مكتب المرهبي للسفريات والسياحه</h1>
+                        <span>خدمات الحج والعمره - وكيل معتمد لجميع شركات النقل الدولي</span>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">الرئيسية</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#about">عن المكتب</a></li>
+                    <li><a href="#partners">شركاؤنا</a></li>
+                    <li><a href="#airlines">شركات الطيران</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو -->
+    <section class="hero">
+        <div class="container">
+            <h2>رحلاتك تبدأ من هنا</h2>
+            <p>مكتب المرهبي للسفريات والسياحه يقدم لك أفضل خدمات السفر والسياحة والحج والعمرة بخبرة تمتد لسنوات</p>
+            <a href="https://wa.me/967777471500?text=مرحباً، أريد الاستفسار عن خدمات السفر والسياحة" class="btn" target="_blank">احجز رحلتك الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا</h2>
+                <p>نقدم مجموعة واسعة من خدمات السفر والسياحة</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>حجز تذاكر طيران</h3>
+                        <p>حجز تذاكر طيران لجميع أنحاء العالم بأفضل الأسعار والخدمات المميزة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>حجز باصات النقل الجماعي</h3>
+                        <p>حجز باصات النقل الجماعي لجميع الوجهات المحلية والدولية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>حجز سيارات ومشاوير خاصة</h3>
+                        <p>خدمات حجز السيارات والمشاوير الخاصة بأسعار منافسة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>حجز فندقي</h3>
+                        <p>حجوزات فندقية داخلية وخارجية بأفضل الأسعار والخدمات</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>قطع رخص دولية</h3>
+                        <p>خدمات قطع الرخص الدولية بكل يسر وسهولة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>رحلات داخلية بين المحافظات</h3>
+                        <p>تنظيم رحلات داخلية بين محافظات اليمن بأسعار مناسبة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>حجز سيارات ومشاوير للسعودية</h3>
+                        <p>خدمات حجز السيارات والمشاوير المتجهة إلى المملكة العربية السعودية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>باقات سياحية متميزة</h3>
+                        <p>باقات سياحية متميزة لعدة وجهات عالمية مع أفضل البرامج</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-kaaba"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>برامج الحج والعمرة</h3>
+                        <p>برامج متكاملة للحج والعمرة مع أفضل الخدمات والرعاية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>توفير تقارير طبية</h3>
+                        <p>توفير التقارير الطبية اللازمة للسفر والعلاج</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>خدمات تأمين السفر</h3>
+                        <p>تقديم أفضل خدمات تأمين السفر للرحلات الدولية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>خدمة إرسال واستلام الطرود</h3>
+                        <p>خدمات إرسال واستلام الطرود المحلية والدولية</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>معاملات زيارة عائلية</h3>
+                        <p>معاملات تأشيرات الزيارة العائلية بكل أنواعها</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>معاملات فيز العمل</h3>
+                        <p>معاملات فيز العمل المضمونة والموثوقة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>معاملات قطع جوازات</h3>
+                        <p>خدمات معاملات قطع الجوازات والبطاقات بكل يسر وسهولة</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>معاملات فيز علاجية</h3>
+                        <p>معاملات الفيز العلاجية والتجارية والدراسية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عن المكتب -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>عن مكتب المرهبي للسفريات والسياحه</h2>
+                <p>مكتب المرهبي للسفريات والسياحه هو أحد أبرز مكاتب السفر والسياحة في اليمن، يقدم خدمات متكاملة تشمل تذاكر الطيران، برامج الحج والعمرة، التأشيرات، الحجوزات الفندقية، والنقل البري.</p>
+                <p>نحن وكيل معتمد لجميع شركات النقل الدولي والطيران، ونتميز بخبرة طويلة في مجال السفر والسياحة ونحرص على تقديم أفضل الخدمات لعملائنا الكرام.</p>
+                <div style="margin-top: 30px;">
+                    <h3 style="color: var(--primary); margin-bottom: 15px;">أوقات الدوام:</h3>
+                    <p>من 8 صباحاً إلى 12 ظهراً</p>
+                    <p>من 3 عصراً إلى 9 مساءً</p>
+                </div>
+            </div>
+            <div class="about-image">
+    <img src="https://i.ibb.co/JFKF0ZKd/Picsart-25-11-18-08-26-24-575.png" alt="مكتب المرهبي للسفريات والسياحه" style="max-width: 300px; margin: 0 auto; display: block;">
+</div>
+        </div>
+    </div>
+</section>
+
+    <!-- قسم شركاؤنا -->
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="section-title">
+                <h2>شركاؤنا</h2>
+                <p>نحن وكيل معتمد لأفضل شركات النقل البري</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <div>شركة البركة</div>
+                </div>
+                <div class="partner-logo">
+                    <div>الكاهلي</div>
+                </div>
+                <div class="partner-logo">
+                    <div>مراكب الجنوب</div>
+                </div>
+                <div class="partner-logo">
+                    <div>النور اكس بركس</div>
+                </div>
+                <div class="partner-logo">
+                    <div>تراحيب</div>
+                </div>
+                <div class="partner-logo">
+                    <div>نجمة المسافر</div>
+                </div>
+                <div class="partner-logo">
+                    <div>العاديات</div>
+                </div>
+                <div class="partner-logo">
+                    <div>رواحل</div>
+                </div>
+                <div class="partner-logo">
+                    <div>رواف</div>
+                </div>
+                <div class="partner-logo">
+                    <div>صقر الحجاز</div>
+                </div>
+                <div class="partner-logo">
+                    <div>الإمبراطور</div>
+                </div>
+                <div class="partner-logo">
+                    <div>المتصدر</div>
+                </div>
+                <div class="partner-logo">
+                    <div>مشوار</div>
+                </div>
+                <div class="partner-logo">
+                    <div>أبو سرهد</div>
+                </div>
+                <div class="partner-logo">
+                    <div>الريادة</div>
+                </div>
+                <div class="partner-logo">
+                    <div>نجمة الأفضل</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم شركات الطيران -->
+<section class="airlines" id="airlines">
+    <div class="container">
+        <div class="section-title">
+            <h2>شركات الطيران</h2>
+            <p>نحن وكيل معتمد لأفضل شركات الطيران العالمية والمحلية</p>
+        </div>
+        <div class="airlines-grid">
+            <!-- الشركات اليمنية أولاً -->
+            <div class="airline-logo">
+                <div>اليمنية</div>
+            </div>
+            <div class="airline-logo">
+                <div>طيران عدن</div>
+            </div>
+            <div class="airline-logo">
+                <div>الملكة بلقيس</div>
+            </div>
+            
+            <!-- الشركات الدولية -->
+            <div class="airline-logo">
+                <div>الاتحاد للطيران</div>
+            </div>
+            <div class="airline-logo">
+                <div>مصر للطيران</div>
+            </div>
+            <div class="airline-logo">
+                <div>القطرية</div>
+            </div>
+            <div class="airline-logo">
+                <div>طيران الخليج</div>
+            </div>
+            <div class="airline-logo">
+                <div>الطيران العماني</div>
+            </div>
+            <div class="airline-logo">
+                <div>الامارات</div>
+            </div>
+            <div class="airline-logo">
+                <div>الملكية الأردنية</div>
+            </div>
+            <div class="airline-logo">
+                <div>السعودية</div>
+            </div>
+            <div class="airline-logo">
+                <div>طيران ناس</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- قسم التواصل -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">اتصل بنا</h2>
+                <p>نحن هنا لمساعدتك في تنظيم رحلتك</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>معلومات التواصل</h3>
+                    <p>نحن دائماً على استعداد لخدمتكم وتلبية احتياجاتكم في مجال السفر والسياحة</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>العنوان</h4>
+                                <p>اليمن - إب - العدين - جوار الهيثم</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>الهاتف</h4>
+                                <p>777471500 | 737577774 | 73590666 | 711771603</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>البريد الإلكتروني</h4>
+                                <p>office.almrhabi@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>أوقات الدوام</h4>
+                                <p>من 8 صباحاً إلى 12 ظهراً</p>
+                                <p>من 3 عصراً إلى 9 مساءً</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>تواصل معنا عبر واتساب</h3>
+                    <a href="https://wa.me/967777471500?text=مرحباً، أريد الاستفسار عن خدمات السفر والسياحة" class="btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <div class="map">
+                <div style="width: 100%; height: 100%; background-color: #e9ecef; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--primary); margin-bottom: 15px;"></i>
+                        <h3 style="color: var(--primary);">خريطة موقع المكتب</h3>
+                        <p style="color: var(--dark);">اليمن - إب - العدين - جوار الهيثم</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>مكتب المرهبي للسفريات والسياحه</h3>
+                    <p>نقدم أفضل خدمات السفر والسياحة والحج والعمرة بخبرة واحترافية عالية. نحن وكيل معتمد لجميع شركات النقل الدولي والطيران.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="https://wa.me/967777471500" class="btn" style="background-color: var(--secondary); color: var(--dark);" target="_blank">اتصل بنا الآن</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#about">عن المكتب</a></li>
+                        <li><a href="#partners">شركاؤنا</a></li>
+                        <li><a href="#airlines">شركات الطيران</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li><a href="#">حجز تذاكر طيران</a></li>
+                        <li><a href="#">حجز باصات النقل الجماعي</a></li>
+                        <li><a href="#">حجز سيارات ومشاوير خاصة</a></li>
+                        <li><a href="#">حجز فندقي</a></li>
+                        <li><a href="#">برامج الحج والعمرة</a></li>
+                        <li><a href="#">معاملات فيز العمل</a></li>
+                        <li><a href="#">معاملات قطع جوازات</a></li>
+                        <li><a href="#">معاملات فيز علاجية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>معلومات التواصل</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-left: 8px;"></i> اليمن - إب - العدين - جوار الهيثم</li>
+                        <li><i class="fas fa-phone" style="margin-left: 8px;"></i> 777471500 | 737577774</li>
+                        <li><i class="fas fa-phone" style="margin-left: 8px;"></i> 73590666 | 711771603</li>
+                        <li><i class="fas fa-envelope" style="margin-left: 8px;"></i> office.almrhabi@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2023 مكتب المرهبي للسفريات والسياحه</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // كود جافا سكريبت بسيط للتنقل السلس
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
